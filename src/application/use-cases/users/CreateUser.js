@@ -63,6 +63,6 @@ export default class CreateUser {
     userData.password = hashedPassword; // Reemplaza la contraseña original con la encriptada
     const newUser = new User(userData) // Cre una nueva instancia del modelo de usuario con los datos actualizados
 
-    return this.userRepository.create(newUser); // Guardar al usuario en el repositorio
+    return await this.userRepository.create(newUser); // Guardar al usuario en el repositorio
   }
 }
